@@ -1,0 +1,51 @@
+
+RABTECH ACADEMY - DATA ANALYTICS INTERNSHIP
+
+DATA QUALITY CONTRACT
+Retail Orders Dataset
+
+1. PURPOSE
+To ensure retail data is accurate, complete, consistent,
+valid, unique and up to date.
+
+2. DECISION OWNER
+Retail Sales Manager
+
+3. DATA QUALITY STANDARDS
+
+COMPLETENESS
+Required fields must have at least 98% completeness.
+Failure: Notify the data owner and investigate missing values.
+
+UNIQUENESS
+Order IDs must be 100% unique.
+Failure: Investigate duplicate records before correction.
+
+VALIDITY
+At least 99% of records must satisfy business rules.
+Quantity and price must be valid.
+Discount must be between 0 and 100%.
+Failure: Quarantine invalid records for investigation.
+
+CONSISTENCY
+At least 98% of values must follow standard formats.
+Failure: Standardize inconsistent categories and dates.
+
+FRESHNESS
+Data must be refreshed within 24 hours.
+Failure: Investigate delayed data updates.
+
+4. ESCALATION PROCESS
+
+Level 1: Data Analyst identifies the issue.
+Level 2: Data Engineer investigates technical problems.
+Level 3: Retail Sales Manager is informed of business impact.
+
+5. MONITORING
+Quality checks must be performed daily.
+Failed checks must be documented and tracked until resolved.
+
+6. APPROVAL
+Decision Owner: Retail Sales Manager
+Project: Retail Data Quality Assessment
+Prepared by: Data Analytics Intern
